@@ -1,0 +1,1 @@
+# Rapido-Business-Strategy-Report-Using-Qualitative-Quantitative-Analysis
